@@ -1,0 +1,11 @@
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:#07130c;height:100%;overflow:hidden;font-family:Verdana,Geneva,sans-serif}
+#wrap{position:relative;width:100vw;height:100vh;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 30%,#123d24,#07130c 70%)}
+canvas{width:min(100vw,177.78vh);height:min(56.25vw,100vh);display:block;box-shadow:0 18px 60px rgba(0,0,0,.55);touch-action:none}
+#touch{position:absolute;inset:0;pointer-events:none;display:none}
+@media (pointer:coarse){#touch{display:block}}
+#stick{position:absolute;left:28px;bottom:28px;width:128px;height:128px;border-radius:50%;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.35);pointer-events:auto;touch-action:none}
+#knob{position:absolute;left:39px;top:39px;width:50px;height:50px;border-radius:50%;background:rgba(255,255,255,.75)}
+#buttons{position:absolute;right:22px;bottom:26px;display:flex;gap:10px;pointer-events:auto}
+#buttons button{width:76px;height:76px;border-radius:50%;border:2px solid rgba(255,255,255,.5);background:rgba(10,40,24,.72);color:#fff;font-weight:700;font-size:13px;touch-action:none}
+#buttons button:active{background:rgba(255,176,32,.85);color:#231400}
